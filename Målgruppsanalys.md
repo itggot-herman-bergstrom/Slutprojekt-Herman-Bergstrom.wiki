@@ -10,4 +10,8 @@ Den främsta Målgruppen är elever på skolan. De ska lätt kunna anmäla sina 
 
 Personalen ska också kunna anmäla liknande problem (fast kanske mer i stil med att skrivmaskinen på våning 2,3,4 är trasig). De ska också kunna anmäla problem åt eleverna.
 
-Jocke corp ska kunna administrera sidan och uppvakta de olika problemen som elever och personal har allmänt. Med hjälp av ett lätthanterligt system kommer de kunna effektivisera de begränsade resurser de har.   
+Jocke corp ska kunna administrera sidan och uppvakta de olika problemen som elever och personal har allmänt. Med hjälp av ett lätthanterligt system kommer de kunna effektivisera de begränsade resurser de har. 
+
+## Eventuella problem mellan målgrupperna
+
+  
