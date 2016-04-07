@@ -12,6 +12,9 @@ Personalen ska också kunna anmäla liknande problem (fast kanske mer i stil med
 
 Jocke corp ska kunna administrera sidan och uppvakta de olika problemen som elever och personal har allmänt. Med hjälp av ett lätthanterligt system kommer de kunna effektivisera de begränsade resurser de har. 
 
-## Eventuella problem mellan målgrupperna
+## Eventuella konflikter mellan målgrupperna
 
+Den största konflikten mellan målgrupperna är faktumet att Jocke corp, för att kunna ge så bra hjälp som möjligt, vill ha så detaljerad information om problemet som möjligt. Däremot orkar nog inte alltid Eleven sitta och skriva en lång utredande text om varför han misstänker att hans dator inte kan installera "tuxy paint".
+
+En lösning på detta skulle kunna vara att ge några "presets" som eleven kan välja mellan. Det skulle t.ex kunna innefatta dropdown lista där man kan välja mellan problem så som "min dator startar inte", eller kanske "problem vi installation av mjukvara".
   
