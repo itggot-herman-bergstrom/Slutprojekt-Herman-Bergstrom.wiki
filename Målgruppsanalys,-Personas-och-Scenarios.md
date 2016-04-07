@@ -22,7 +22,9 @@ En lösning på detta skulle kunna vara att ge några "presets" som eleven kan v
 
 # Personas
 
-## **Thomas Gates** ![](https://s3.amazonaws.com/uifaces/faces/twitter/jsa/128.jpg) 
-  Med Bill Gates till pappa vet 17-årige Thomas hur man hanterar en dator. Han lämnar inte huset utan sin laptop och använder den ofta. Ordningsam som han är har Thomas en kalender med alla skolans aktiviter, uppgifter och prov inskrivna. Thomas dröm och mål är att följa i sin faders fotsteg och bli en systemutvecklare i världsklass. 
+## **Thomas Gates**
+  Med Bill Gates till pappa vet 17-årige Thomas hur man hanterar en dator. Han lämnar inte huset utan sin laptop och använder den ofta. Ordningsam som han är har Thomas en kalender med alla skolans aktiviter, uppgifter och prov inskrivna. Thomas dröm och mål är att följa i sin faders fotsteg och bli en systemutvecklare i världsklass.
+
+Med sina IT-kunskaper är Thomas aldrig rädd för en utmaning när det kommer till programmering. Han älskar problemlösning och att designa gränssnitt. Han favoritaktiviteter utanför IT är att kolla på film och spela schack.
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/jsa/128.jpg)  
