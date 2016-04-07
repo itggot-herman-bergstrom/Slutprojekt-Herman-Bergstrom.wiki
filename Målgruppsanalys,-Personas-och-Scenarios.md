@@ -27,4 +27,4 @@ En lösning på detta skulle kunna vara att ge några "presets" som eleven kan v
 
 Med sina IT-kunskaper är Thomas aldrig rädd för en utmaning när det kommer till programmering. Han älskar problemlösning och att designa gränssnitt. Han favoritaktiviteter utanför IT är att kolla på film och spela schack.
 
-                            ![](https://s3.amazonaws.com/uifaces/faces/twitter/jsa/128.jpg) 
+![](https://s3.amazonaws.com/uifaces/faces/twitter/jsa/128.jpg)
