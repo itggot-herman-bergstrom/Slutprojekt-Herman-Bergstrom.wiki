@@ -6,15 +6,17 @@ Jocke corp önskar sig en hemsida där man kan rapportera eventuella problem man
 
 ## Målgrupper
 
-Den främsta Målgruppen är elever på skolan. De ska lätt kunna anmäla sina problem så att personalen på Jocke corp kan se och hjälpa dem. Problemen kan innefatta saker så som; trasiga datorer, virus, stöld, eller hjälp vid instalering av mjukvara.
+Den främsta målgruppen är elever på skolan. De ska lätt kunna anmäla sina problem så att personalen på Jocke corp kan se och hjälpa dem. Problemen kan innefatta saker så som; trasiga datorer, virus, stöld, eller hjälp vid installering av mjukvara.
 
-Personalen ska också kunna anmäla liknande problem (fast kanske mer i stil med att skrivmaskinen på våning 2,3,4 är trasig). De ska också kunna anmäla problem åt eleverna.
+Denna målgruppen kan sedan delas in i två stycken separata grupper, nämligen IT-kunnande och ej IT-kunnande elever. Systemet måste vara lätthanterligt för båda dessa grupper, d.v.s att man måste kunna anmäla ett problem trots att man inte är särskild datorkunnig.
+
+Personalen ska också kunna anmäla liknande problem (fast kanske mer i stil med att skrivaren på våning 2,3,4 är trasig). De ska också kunna anmäla problem åt eleverna.
 
 Jocke corp ska kunna administrera sidan och uppvakta de olika problemen som elever och personal har allmänt. Med hjälp av ett lätthanterligt system kommer de kunna effektivisera de begränsade resurser de har. 
 
 ## Eventuella konflikter mellan målgrupperna
 
-Den största konflikten mellan målgrupperna är faktumet att Jocke corp, för att kunna ge så bra hjälp som möjligt, vill ha så detaljerad information om problemet som möjligt. Däremot orkar nog inte alltid Eleven sitta och skriva en lång utredande text om varför han misstänker att hans dator inte kan installera "tuxy paint".
+Den största konflikten mellan målgrupperna är faktumet att Jocke corp, för att kunna ge så bra hjälp som möjligt, vill ha så detaljerad information om problemet som möjligt. Däremot orkar nog inte alltid eleven sitta och skriva en lång utredande text om varför han misstänker att hans dator inte kan installera "tuxy paint".
 
 En lösning på detta skulle kunna vara att ge några "presets" som eleven kan välja mellan. Det skulle t.ex kunna innefatta dropdown lista där man kan välja mellan problem så som "min dator startar inte", eller kanske "problem vi installation av mjukvara".
   
