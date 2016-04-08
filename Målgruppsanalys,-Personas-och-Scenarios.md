@@ -44,5 +44,6 @@ Hon har själv två barn och är lyckligt gift med pengarmaskinen Rickard. Som d
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/esthercrawford/128.jpg)
 
 ## **Baniel Derg**
+Den begåvade IT-teknikern Baniel Derg är kugghjulet som får Jocke Corp att forsätta gå. Startade sin karriär på IT-Gymnasiet 2007 genom att skapa skolans första facebook profil. 
 
 ![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t34.0-12/12980502_1147419241957148_233969554_n.jpg?oh=c124137f8a39bbb8efb4c1099e04d133&oe=5708FA6D)
