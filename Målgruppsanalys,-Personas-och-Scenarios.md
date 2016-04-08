@@ -32,6 +32,6 @@ Med sina IT-kunskaper är Thomas aldrig rädd för en utmaning när det kommer t
 ## **Designaren Dora**
 Designaren Dora har alltid älskat att designa. Hon har en passion för allting där man skapar, från måleri till keramik. Hennes dröm är att skapa en egen klädkollektion. Dora är 18 år och går just nu sitt tredje år på IT-Gymnasiet Göteborg i design-linjen.
 
-På sin fritid föredrar Dora att spendera tid med sin pojkvän eller kolla på serier på netflix.   
+Dora år nytänkande och är bra på att tänka utanför rutan. Däremot är hon inte särskilt tekniskt begåvad. På sin fritid föredrar Dora att spendera tid med sin pojkvän eller kolla på serier på netflix.   
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/allisongrayce/128.jpg)
