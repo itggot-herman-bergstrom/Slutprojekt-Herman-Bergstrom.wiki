@@ -37,3 +37,6 @@ Dora år nytänkande och är bra på att tänka utanför rutan. Däremot är hon
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/allisongrayce/128.jpg)
 
 ## **Läraren Linnea**
+Läraren Linnea är en dedikerad lärare på IT-Gymnasiet Göteborg. Hon gör allting för att hennes elever ska lyckas så bra som möjligt. En stark ledare som aldrig skulle ta emot några mutor eller favorisera, 55-åriga Linnea är en varmhjärtad människa. Hon ville lära ut på IT-Gymnasiet då hon är relativt bekväm med teknik (för sin ålder) och tycker att datorn är ett jättebra medium för att lära ut. 
+
+Hon har själv två barn och är lyckligt gift med pengarmaskinen Rickard. Som den äkta familjemänniskan hon är, bor Linnea i en villa strax utanför Sävedalen. Hennes favoritaktiviteter bortsett från att lära ut är fredagsmys med familjen och att dansa bugg.
