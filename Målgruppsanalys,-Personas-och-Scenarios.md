@@ -35,3 +35,5 @@ Designaren Dora har alltid älskat att designa. Hon har en passion för allting 
 Dora år nytänkande och är bra på att tänka utanför rutan. Däremot är hon inte särskilt tekniskt begåvad. På sin fritid föredrar Dora att spendera tid med sin pojkvän eller kolla på serier på netflix.   
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/allisongrayce/128.jpg)
+
+![](https://flic.kr/p/cf4WmS)
