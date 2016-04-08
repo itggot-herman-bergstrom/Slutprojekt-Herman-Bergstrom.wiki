@@ -46,6 +46,6 @@ Hon har själv två barn och är lyckligt gift med pengarmaskinen Rickard. Som d
 ## **Baniel Derg**
 Den begåvade IT-teknikern Baniel Derg är kugghjulet som får Jocke Corp att forsätta gå. Startade sin karriär på IT-Gymnasiet Göteborg 2007 genom att skapa skolans första facebook profil. Ryktet har det att denna ensamglidare har nekat jobb från IT-jättar så som microsoft och apple då hans hjärta verkligen låg med skolan.
 
-På grund av sitt geni känner Baniel att han inte vill slösa för mycket tid på att hjälpa elever och vill alltid jobba tidseffektivt. Hans favoritaktivitet utanför IT-branchen är att bota cancer och skapa världsfred.    
+På grund av sitt geni känner Baniel att han inte vill slösa för mycket tid på att hjälpa elever och vill alltid jobba tidseffektivt. Hans favoritaktivitet utanför jobbet är att dricka öl och kolla på gulliga katt videor.
 
 ![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t34.0-12/12980502_1147419241957148_233969554_n.jpg?oh=c124137f8a39bbb8efb4c1099e04d133&oe=5708FA6D)
