@@ -45,4 +45,4 @@ Hon har själv två barn och är lyckligt gift med pengarmaskinen Rickard. Som d
 
 ## **Baniel Derg**
 
-![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xpf1/v/t34.0-12/12980461_1147414175290988_1208649334_n.jpg?oh=26dbf932f7de5e96d83da6149889a78e&oe=57090FF6)
+![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t34.0-12/12980502_1147419241957148_233969554_n.jpg?oh=c124137f8a39bbb8efb4c1099e04d133&oe=5708FA6D)
