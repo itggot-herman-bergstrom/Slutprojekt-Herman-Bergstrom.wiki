@@ -36,4 +36,4 @@ Dora år nytänkande och är bra på att tänka utanför rutan. Däremot är hon
 
 ![](https://s3.amazonaws.com/uifaces/faces/twitter/allisongrayce/128.jpg)
 
-![](https://flic.kr/p/cf4WmS)
+## **Läraren Linnea**
