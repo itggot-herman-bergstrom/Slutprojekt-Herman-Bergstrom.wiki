@@ -48,4 +48,4 @@ Den begåvade IT-teknikern Baniel Derg är kugghjulet som får Jocke Corp att fo
 
 På grund av sitt geni känner Baniel att han inte vill slösa för mycket tid på att hjälpa elever och vill alltid jobba tidseffektivt. Hans favoritaktivitet utanför jobbet är att dricka öl och kolla på gulliga katt videor.
 
-![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t34.0-12/12980502_1147419241957148_233969554_n.jpg?oh=c124137f8a39bbb8efb4c1099e04d133&oe=5708FA6D)
+![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t34.0-12/12980502_1147419241957148_233969554_n.jpg?oh=87a46246a0d6281bd72e45539e8baeac&oe=570C462D)
