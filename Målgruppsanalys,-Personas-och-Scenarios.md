@@ -61,6 +61,10 @@ När en arbetare på Jocke corp får tid för det, svarar hen på ärendet och e
 
 Designaren Dora är helt förtvivlad. Hennes projekt som hon har jobbat på i snart 3 månader finns endast på skoldatorn. Problemet är att hon inte längre kan starta den! Nu försöker hon desperat hitta en lösning till problemet. Hon går in och loggar in på problemhanterings-hemsidan och ska just skapa ett nytt ärende, när hon märker en liten ruta som lyder "vanliga problem". Hon klickar på rutan och där finns det en flik där det står "Min dator startar inte". Hon klickar på den. Där står det bland annat att detta kan vara en följd av att batteriet inte sitter i ordentligt. Hon vänder på laptopen och märker att detta faktiskt stämmer. Hon trycker in batteriet och *vips*, datorn startar.
 
+### Scenario 3
+
+Läraren Linnea, rar som hon är, märker att Victor den virrige inte arbetar ordentligt
+
  
 
  
