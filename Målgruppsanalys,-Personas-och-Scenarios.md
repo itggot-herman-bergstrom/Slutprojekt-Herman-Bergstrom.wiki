@@ -63,7 +63,9 @@ Designaren Dora är helt förtvivlad. Hennes projekt som hon har jobbat på i sn
 
 ### Scenario 3
 
-Läraren Linnea, rar som hon är, märker att Victor den virrige inte arbetar ordentligt
+Läraren Linnea märker att Victor den virrige inte arbetar ordentligt. Hon går fram för att prata med honom, då hon märker att hans dator blinkar rött och skriker latin baklänges. Rar som hon är, uppmanar Linnea Victor att jobba vidare på papper medan hon anmäler problemet. 
+
+Hon loggar in på sitt konto där hon har lärar-behörigheter. Dessa behörigheter gör att hon kan anmäla problem åt sina elever. Hon klickar på "skapa nytt ärende" knappen. Då hon har dessa behörigheter kan hon nu välja om hon vill anmäla ett eget problem eller om hon vill anmäla åt en elev. Hon klickar på elev och kommer då till en sida som liknar elevernas anmälningssida. Hon kan välja klass och sedan, utifrån detta, den elev som hon anmäler problemet åt. Hon väljer kategorin "Datorproblem" och beskriver sedan problemet översiktligt då hon inte har särskilt bra koll på vad som händer. Hon kan sedan välja om hon vill vara delaktigt i den kommande konversationen eller om meddelandena bara ska gå mellan en administratör och Victor. Då hon vet att Victor är så virrig väljer hon att delta.   
 
  
 
