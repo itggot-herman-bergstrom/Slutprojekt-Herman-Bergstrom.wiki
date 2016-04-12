@@ -52,4 +52,12 @@ På grund av sitt geni känner Baniel att han inte vill slösa för mycket tid p
 
 # Scenarios
 
+### Scenario 1
+När den redige Thomas Gates en dag öppnar skåpet och märker att hans dator är stulen blir han utom sig. Vad ska han nu ta sig till?! Han går hem och sätter sig direkt framför datorn för att anmäla stölden. Han går in på hemsidan och loggar in med sin skolemail-inloggning. Som elev har han behörigheten att skapa ett ärende, vilket han gör genom att klicka på den stora "skapa nytt ärende" knappen. Därefter väljer han kategorin "stöld" och börjar specificera händelsen med information så som datum, tid och vad som blivit stulet.
+
+När en arbetare på Jocke corp får tid för det, svarar hen på ärendet och en konversation i form meddelanden frammåt tillbaka följer. Det är lätt för Thomas att hänga med då man kan se alla meddelanden som skickats likt en sms konversation på mobilen. 
+
+### Scenario 2  
+
+ 
 
