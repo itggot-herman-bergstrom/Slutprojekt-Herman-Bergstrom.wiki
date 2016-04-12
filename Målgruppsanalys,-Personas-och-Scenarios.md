@@ -67,7 +67,13 @@ Läraren Linnea märker att Victor den virrige inte arbetar ordentligt. Hon går
 
 Hon loggar in på sitt konto där hon har lärar-behörigheter. Dessa behörigheter gör att hon kan anmäla problem åt sina elever. Hon klickar på "skapa nytt ärende" knappen. Då hon har dessa behörigheter kan hon nu välja om hon vill anmäla ett eget problem eller om hon vill anmäla åt en elev. Hon klickar på elev och kommer då till en sida som liknar elevernas anmälningssida. Hon kan välja klass och sedan, utifrån detta, den elev som hon anmäler problemet åt. 
 
-Hon väljer kategorin "Datorproblem" och beskriver sedan problemet översiktligt då hon inte har särskilt bra koll på vad som händer. Hon kan sedan välja om hon vill vara delaktigt i den kommande konversationen eller om meddelandena bara ska gå mellan en administratör och Victor. Då hon vet att Victor är så virrig väljer hon att delta.   
+Hon väljer kategorin "Datorproblem" och beskriver sedan problemet översiktligt då hon inte har särskilt bra koll på vad som händer. Hon kan sedan välja om hon vill vara delaktigt i den kommande konversationen eller om meddelandena bara ska gå mellan en administratör och Victor. Då hon vet att Victor är så virrig väljer hon att delta.
+
+### Scenario 4
+
+Den briljanta IT-teknikern Baniel Derg sitter på Jocke corps högkvarter. Redo för en ny utmaning stänger han ner katt-gifsen och, tack vare sin administratör rättigheter, börjar han kolla igenom öppna ärenden. Dessa är uppradade i en lista som ,"by default", är sorterad efter datum då ärendena öppnades. Då han utan tvivel är den mest intelligenta människan på Jocke corp har han fått som uppgift att ta han om alla problem som har med datorproblem att göra. Han väljer därför att filtrera ärendena efter kategorin "datorproblem" så att han kan fokusera på dessa.
+
+Han väljer förstås det ärende som har fått vänta längst och börjar läsa igenom beskrivningen av problemet. Till hans stora glädje märker han att det är Thomas Gates som har fyllt i rapporten, vilket innebär att han har fått en ytterst väl specificerad beskrivning av problemet och datorns specs. Han skickar en eventuell lösning till Thomas som tackar så mycket och markerar ärendet som löst. Effektiviteten har nu gjort att Baniel ligger långt framför sitt schema, vilket ger honom tiden att kolla på ett "rick & morty" avsnitt innan han går vidare till nästa ärende.   
 
  
 
