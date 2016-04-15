@@ -52,16 +52,16 @@ På grund av sitt geni känner Baniel att han inte vill slösa för mycket tid p
 
 # Scenarios
 
-### Scenario 1
+### Skapa nytt ärende
 När den redige Thomas Gates en dag öppnar skåpet och märker att hans dator är stulen blir han utom sig. Vad ska han nu ta sig till?! Han går hem och sätter sig direkt framför datorn för att anmäla stölden. Han går in på hemsidan och loggar in med sin skolemail-inloggning. Som elev har han behörigheten att skapa ett ärende, vilket han gör genom att klicka på den stora "skapa nytt ärende" knappen. Därefter väljer han kategorin "stöld" och börjar specificera händelsen med information så som datum, tid och vad som blivit stulet.
 
 När en arbetare på Jocke corp får tid för det, svarar hen på ärendet och en konversation i form meddelanden frammåt tillbaka följer. Det är lätt för Thomas att hänga med då man kan se alla meddelanden som skickats likt en sms konversation på mobilen. 
 
-### Scenario 2
+### Vanliga problem
 
 Designaren Dora är helt förtvivlad. Hennes projekt som hon har jobbat på i snart 3 månader finns endast på skoldatorn. Problemet är att hon inte längre kan starta den! Nu försöker hon desperat hitta en lösning till problemet. Hon går in och loggar in på problemhanterings-hemsidan och ska just skapa ett nytt ärende, när hon märker en liten ruta som lyder "vanliga problem". Hon klickar på rutan och där finns det en flik där det står "Min dator startar inte". Hon klickar på den. Där står det bland annat att detta kan vara en följd av att batteriet inte sitter i ordentligt. Hon vänder på laptopen och märker att detta faktiskt stämmer. Hon trycker in batteriet och *vips*, datorn startar.
 
-### Scenario 3
+### Anmälning av lärare åt elev
 
 Läraren Linnea märker att Victor den virrige inte arbetar ordentligt. Hon går fram för att prata med honom, då hon märker att hans dator blinkar rött och skriker latin baklänges. Rar som hon är, uppmanar Linnea Victor att jobba vidare på papper medan hon anmäler problemet. 
 
@@ -69,7 +69,7 @@ Hon loggar in på sitt konto där hon har lärar-behörigheter. Dessa behörighe
 
 Hon väljer kategorin "Datorproblem" och beskriver sedan problemet översiktligt då hon inte har särskilt bra koll på vad som händer. Hon kan sedan välja om hon vill vara delaktigt i den kommande konversationen eller om meddelandena bara ska gå mellan en administratör och Victor. Då hon vet att Victor är så virrig väljer hon att delta.
 
-### Scenario 4
+### Ärendehantering
 
 Den briljanta IT-teknikern Baniel Derg sitter på Jocke corps högkvarter. Redo för en ny utmaning stänger han ner katt-gifsen och, tack vare sin administratör rättigheter, börjar han kolla igenom öppna ärenden. Dessa är uppradade i en lista som ,"by default", är sorterad efter datum då ärendena öppnades. Då han utan tvivel är den mest intelligenta människan på Jocke corp har han fått som uppgift att ta han om alla problem som har med datorproblem att göra. Han väljer därför att filtrera ärendena efter kategorin "datorproblem" så att han kan fokusera på dessa.
 
