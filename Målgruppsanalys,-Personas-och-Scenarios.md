@@ -75,7 +75,8 @@ Den briljanta IT-teknikern Baniel Derg sitter på Jocke corps högkvarter. Redo 
 
 Han väljer förstås det ärende som har fått vänta längst och börjar läsa igenom beskrivningen av problemet. Till hans stora glädje märker han att det är Thomas Gates som har fyllt i rapporten, vilket innebär att han har fått en ytterst väl specificerad beskrivning av problemet och datorns specs. Han skickar en eventuell lösning till Thomas som tackar så mycket och markerar ärendet som löst. Effektiviteten har nu gjort att Baniel ligger långt framför sitt schema, vilket ger honom tiden att kolla på ett "rick & morty" avsnitt innan han går vidare till nästa ärende.   
 
- 
+### Användarhantering
 
+En ny termin har börjat och Baniel Derg har en hel årskurs av användare som inte längre går på skolan. Han går därför in och börjar avlägsna elever som har gått ut. Samtidigt har en ny entreprenör börjat jobba på Jocke corp. David den Duglige är här för att hjälpa Ärendehanteringsteamet med deras kamper. Baniel klickar därför på "Lägg till ny användare" knappen för att manuellt lägga till honom.
  
 
