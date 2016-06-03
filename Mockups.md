@@ -42,3 +42,24 @@ Edit användare
 ![](https://raw.githubusercontent.com/itggot-herman-bergstrom/Slutprojekt-Herman-Bergstrom/09958e6e282f0930fcb2d5a6f0a3d2dfec76d345/misc/Mockups/ny_anv%C3%A4ndare.jpg)
 Lägg manuellt till en användare
 
+# Mobil-Mockups
+
+### Har bara gjort för de sidor som har fått noterbara förändringar, d.v.s inte bara en smalare anpassning.
+
+![](https://github.com/itggot-herman-bergstrom/Slutprojekt-Herman-Bergstrom/blob/master/misc/Mockups/%C3%84rende_elev_mobil.jpeg?raw=true)
+
+Ärendesidan för elever
+
+![](https://github.com/itggot-herman-bergstrom/Slutprojekt-Herman-Bergstrom/blob/master/misc/Mockups/%C3%84rende_elev_mobil2.jpeg?raw=true)
+
+Ärendesidan för elever när man har valt ett ärende
+
+![](https://github.com/itggot-herman-bergstrom/Slutprojekt-Herman-Bergstrom/blob/master/misc/Mockups/%C3%84rende_administrat%C3%B6r_mobil.jpeg?raw=true)
+
+Ärendesidan för administratörer
+
+![](https://github.com/itggot-herman-bergstrom/Slutprojekt-Herman-Bergstrom/blob/master/misc/Mockups/%C3%84rende_administrat%C3%B6r_mobil2.jpeg?raw=true)
+
+Ärendesidan för administratörer när man har valt en status
+
+
